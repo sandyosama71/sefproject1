@@ -398,9 +398,7 @@ padding-top: 130px;
     visibility: hidden;
 }
 
-.largeinfo{
-    padding-top: 82%;
-}
+
 
 .info p {
     font-family: 'Cinzel', serif;
@@ -432,26 +430,11 @@ padding-top: 130px;
 
 }
 
-.tail1:hover .info {
-    visibility:visible;
-}
-.tail1::after{
-    content: "";
-    position: absolute;
-  
-   z-index: 6;
-    background-color:#e5dac780;
-   
-    transition: 0.4s;
-}
-.tail1:hover::after {
-    width: 100%;
-    height: 100%;
-}
+
 .tail2{
     height:475px ;
 
-    width: 68%;
+    width: 100%;
    
    
     float: left;
@@ -463,7 +446,7 @@ padding-top: 130px;
     margin-bottom: 2%;
  }
  .photo1{
-    width: 48%;
+    width: 32%;
     height: 100%;
     
     float: left;
@@ -473,12 +456,18 @@ padding-top: 130px;
  }
  .img1{
     background-image:url(../image/road_landscape_rectangle.png) ;
-   
+       margin-left:0 ;
     background-repeat: no-repeat;
    background-size: cover;
  }
   .img2{
     background-image:url(../image/santorini_rectangle.png) ;
+    
+    background-repeat: no-repeat;
+   background-size: cover;
+ }
+  .img5{
+    background-image:url(../image/Alexandria-City-Egypt.jpg) ;
     
     background-repeat: no-repeat;
    background-size: cover;
@@ -491,6 +480,12 @@ padding-top: 130px;
  }
    .img3{
     background-image:url(../image/luxor_rectangle.png) ;
+       margin-left:0 ;
+    background-repeat: no-repeat;
+   background-size: cover;
+ }
+    .img6{
+    background-image:url(../image/siwa.jpg) ;
     
     background-repeat: no-repeat;
    background-size: cover;
